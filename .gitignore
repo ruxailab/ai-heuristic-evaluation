@@ -167,8 +167,6 @@ Desktop.ini
 *~
 
 # Project-specific ignores
-*.md
-*.rst
 *.log
 *.logs
 logs/
@@ -200,8 +198,13 @@ _test.py
 firebase-debug.log
 firestore-debug.log
 ui-debug.log
+firebase.json
+.firebaserc
 
 # RUXAILAB
 RUXAILAB/node_modules/
 RUXAILAB/dist/
 RUXAILAB/.firebase/
+
+# Model weights
+weights/
