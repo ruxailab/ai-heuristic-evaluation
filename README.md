@@ -10,10 +10,20 @@ This system combines Microsoft's OmniParser for UI element detection with LLM-ba
 
 ### Phase 1 Implementation (Complete)
 
-**Nielsen's Heuristics H1-H3 Mapped**
-- H1: Visibility of System Status
-- H2: Match Between System and Real World
-- H3: User Control and Freedom
+**Nielsen's Heuristics H1–H10 Supported**
+
+The evaluation engine currently supports all 10 Nielsen usability heuristics:
+
+- H1: Visibility of System Status  
+- H2: Match Between System and Real World  
+- H3: User Control and Freedom  
+- H4: Consistency and Standards  
+- H5: Error Prevention  
+- H6: Recognition Rather Than Recall  
+- H7: Flexibility and Efficiency of Use  
+- H8: Aesthetic and Minimalist Design  
+- H9: Help Users Recognize, Diagnose, and Recover from Errors  
+- H10: Help and Documentation 
 
 **UI Element Detection Pipeline**
 - OmniParser integration for detecting UI components
