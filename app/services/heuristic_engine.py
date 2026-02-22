@@ -217,7 +217,25 @@ For each violation found, provide:
 - affected_elements: List of element content/text affected
 - recommendation: Specific actionable recommendation to fix
 
-Respond with a JSON array of violations. If no violations found, return empty array [].
+Respond with a JSON object in the following format:
+
+{
+  "violations": [
+    {
+      "criterion_id": "...",
+      "severity": "...",
+      "description": "...",
+      "affected_elements": [],
+      "recommendation": "..."
+    }
+  ]
+}
+
+If no violations are found, return:
+
+{
+  "violations": []
+}
 
 Example response format:
 [
@@ -262,13 +280,7 @@ You have access to "Relevant examples and best practices" above (from the RAG Kn
             parsed = json.loads(content)
             
             # Handle different response formats
-            violations_data = parsed
-            if isinstance(parsed, dict):
-                # If wrapped in object, try common keys
-                for key in ['violations', 'results', 'findings', 'issues']:
-                    if key in parsed:
-                        violations_data = parsed[key]
-                        break
+            violations_data = parsed.get("violations", [])
             
             if not isinstance(violations_data, list):
                 self.logger.warning(f"LLM response not a list: {violations_data}")
