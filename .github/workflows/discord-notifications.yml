@@ -1,0 +1,34 @@
+name: GitHub to Discord Notification
+
+on:
+  push:
+    branches: [ main ]
+    paths-ignore:
+      - '.github/**'
+  pull_request:
+    types: [ opened ]
+  issues:
+    types: [ opened ]
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send notification to Discord
+        run: |
+          EVENT="${{ github.event_name }}"
+          REPO="${{ github.repository }}"
+          ACTOR="${{ github.actor }}"
+          URL="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+          jq -n \
+            --arg event "$EVENT" \
+            --arg repo "$REPO" \
+            --arg actor "$ACTOR" \
+            --arg url "$URL" \
+            '{content: ("**" + $event + "** in **" + $repo + "**\n Actor: " + $actor + "\n Workflow Run: " + $url)}' \
+          | curl -X POST \
+              -H "Content-Type: application/json" \
+              -d @- \
+              "${{ secrets.DISCORD_WEBHOOK_URL }}" \
+              --fail
