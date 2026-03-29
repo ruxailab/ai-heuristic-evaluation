@@ -178,6 +178,18 @@ NIELSEN_HEURISTICS = {
                 "description": "Contextual help",
                 "evaluation": "Instructions or help text is visible in context when relevant",
                 "severity_weights": {"critical": 6, "major": 4, "minor": 2, "cosmetic": 1}
+            },
+            {
+                "id": "H6.3",
+                "description": "Breadcrumb or location awareness",
+                "evaluation": "Users can see where they are in the interface without having to remember the path they took (breadcrumbs, active menu highlights, page titles)",
+                "severity_weights": {"critical": 8, "major": 5, "minor": 2, "cosmetic": 1}
+            },
+            {
+                "id": "H6.4",
+                "description": "Recently used items or search history",
+                "evaluation": "Interface surfaces recently accessed items, searches, or actions to reduce re-entry effort",
+                "severity_weights": {"critical": 4, "major": 3, "minor": 2, "cosmetic": 1}
             }
         ]
     },
@@ -195,6 +207,18 @@ NIELSEN_HEURISTICS = {
                 "id": "H7.2",
                 "description": "Customization options",
                 "evaluation": "Users can tailor frequent actions or views to their needs",
+                "severity_weights": {"critical": 4, "major": 3, "minor": 2, "cosmetic": 1}
+            },
+            {
+                "id": "H7.3",
+                "description": "Search and filter for power users",
+                "evaluation": "Advanced search or filter options allow expert users to access content quickly without navigating step by step",
+                "severity_weights": {"critical": 6, "major": 4, "minor": 2, "cosmetic": 1}
+            },
+            {
+                "id": "H7.4",
+                "description": "Bulk operations support",
+                "evaluation": "Users can perform actions on multiple items at once (bulk delete, bulk export) rather than repeating individual steps",
                 "severity_weights": {"critical": 4, "major": 3, "minor": 2, "cosmetic": 1}
             }
         ]
@@ -214,6 +238,18 @@ NIELSEN_HEURISTICS = {
                 "description": "High signal-to-noise ratio",
                 "evaluation": "Content is focused on the user's current task; irrelevant info is removed",
                 "severity_weights": {"critical": 6, "major": 4, "minor": 2, "cosmetic": 1}
+            },
+            {
+                "id": "H8.3",
+                "description": "Visual hierarchy guides attention",
+                "evaluation": "Size, weight, and position of elements direct the user's eye to the most important content first; secondary elements are visually subordinate",
+                "severity_weights": {"critical": 8, "major": 5, "minor": 2, "cosmetic": 1}
+            },
+            {
+                "id": "H8.4",
+                "description": "Appropriate use of color and contrast",
+                "evaluation": "Color is used purposefully to convey meaning or guide attention, not decoratively; contrast ratios meet accessibility standards (WCAG AA minimum)",
+                "severity_weights": {"critical": 8, "major": 5, "minor": 3, "cosmetic": 1}
             }
         ]
     },
@@ -232,6 +268,18 @@ NIELSEN_HEURISTICS = {
                 "description": "Constructive solutions",
                 "evaluation": "Errors suggest how to fix the problem, not just what went wrong",
                 "severity_weights": {"critical": 10, "major": 7, "minor": 3, "cosmetic": 1}
+            },
+            {
+                "id": "H9.3",
+                "description": "Error location clearly highlighted",
+                "evaluation": "The interface visually indicates where the error occurred (inline field errors, highlighted sections) so users do not have to search for the problem",
+                "severity_weights": {"critical": 10, "major": 6, "minor": 3, "cosmetic": 1}
+            },
+            {
+                "id": "H9.4",
+                "description": "User data preserved on error",
+                "evaluation": "When an error occurs (e.g., form submission failure), previously entered data is not cleared and users do not have to re-enter it",
+                "severity_weights": {"critical": 10, "major": 7, "minor": 3, "cosmetic": 1}
             }
         ]
     },
@@ -249,6 +297,18 @@ NIELSEN_HEURISTICS = {
                 "id": "H10.2",
                 "description": "Task-focused documentation",
                 "evaluation": "Documentation focuses on user tasks and concrete steps",
+                "severity_weights": {"critical": 6, "major": 4, "minor": 2, "cosmetic": 1}
+            },
+            {
+                "id": "H10.3",
+                "description": "Contextual tooltips and inline help",
+                "evaluation": "Tooltips, placeholder text, or inline hints are available at the point of need so users do not have to leave the current context to find guidance",
+                "severity_weights": {"critical": 6, "major": 4, "minor": 2, "cosmetic": 1}
+            },
+            {
+                "id": "H10.4",
+                "description": "Onboarding for first-time users",
+                "evaluation": "New users receive a guided introduction or onboarding flow that covers the core tasks without overwhelming them",
                 "severity_weights": {"critical": 6, "major": 4, "minor": 2, "cosmetic": 1}
             }
         ]
